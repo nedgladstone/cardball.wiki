@@ -25,6 +25,21 @@
         * Apply rules about when game ends
         * Final screen with scorecard
 * Build backend of demo
+    * Postgres db with schema:
+        * Card {id, set, number in set, player name, team, status, notes, image}
+        * Card Set {id, publisher, year, cards}
+        * Card Image {id, card, data blob}
+        * Team {id, team name}
+        * Player {id, card}
+        * Player Game Stats {id, player, at bats as hitter}
+        * Pitcher Game Stats {id, player, at bats as pitcher}
+        * At Bat {id, game, inning, batter in inning, pitcher, batter, hitting result, hit location, outs caused, bases stolen, rbi, run scored}
+        * Game {id, visiting team, home team, innings, scorecard}
+        * Inning {id, game, inning number, visiting team score, home team score, at bats}
+    * How to build the PG schema?
+        * Model entity-relationship diagram?
+        * Manual table creates?
+        * Java objects?
     * One-time read of CSV file or web scrape to get a set of cards and populate a pg db
         * Copy from WhizKids Hack
     * One-time web scrape to get card images into db
