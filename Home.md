@@ -8,6 +8,7 @@
 * Search for Micronaut examples that use EclipseLink
     * Start with this tutorial that uses Hibernate instead https://guides.micronaut.io/micronaut-data-access-jpa-hibernate/guide/index.html 
     * Later try to replace Hibernate with EclipseLink?
+* Create a project in Rally to track work
 * Do a Micronaut tutorial
     * https://guides.micronaut.io/micronaut-data-access-jpa-hibernate/guide/index.html 
 * Finalize scope of demo project
