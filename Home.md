@@ -2,6 +2,9 @@
 
 ## Project Plan
 * Download The Mole and try to learn from it
+    * Mole makes direct SQL calls using JDBC, so no JPA
+    * MVC layout was enlightening
+    * JS code was enlightening
 * Search for Micronaut examples that use EclipseLink
 * Do a Micronaut tutorial
 * Finalize scope of demo project
