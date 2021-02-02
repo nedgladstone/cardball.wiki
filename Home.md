@@ -6,10 +6,50 @@
     * MVC layout was enlightening
     * JS code was enlightening
 * Search for Micronaut examples that use EclipseLink
+    * Start with this tutorial that uses Hibernate instead https://guides.micronaut.io/micronaut-data-access-jpa-hibernate/guide/index.html 
+    * Later try to replace Hibernate with EclipseLink?
 * Do a Micronaut tutorial
+    * https://guides.micronaut.io/micronaut-data-access-jpa-hibernate/guide/index.html 
 * Finalize scope of demo project
+    * Reuse baseball card database from WhizKids Hackathon
+    * Was that ever persisted as an actual database, or was it just read in from CSV and stored in memory?
+    * Game simulator using historical stats and card images
+        * Choose teams by looping through positions and choosing players for each position (later including extras?)
+        * Filter criteria for choices (year, +/- on year, league, team, card set)
+        * Place defensive players' card images on a field
+        * Use simple randomization taking into account pitcher and batter stats to play
+        * No coach interaction at first
+        * Batted/thrown ball animation?
+        * Potential coach interaction later - bunt, pinch hit, relief pitcher, defensive switch (enforce no reentry)
+        * Scoreboard
+        * Apply rules about when game ends
+        * Final screen with scorecard
 * Build backend of demo
+    * One-time read of CSV file or web scrape to get a set of cards and populate a pg db
+        * Copy from WhizKids Hack
+    * One-time web scrape to get card images into db
+        * Copy from WhizKids Hack
+    * Micronaut server
+        * What are the endpoints?
 * Build frontend of demo
+    * JavaScript/React frontend
+    * Screens:
+        * Team assembly (loop through positions {scroll through card images + name + team + year + stats; pick player})
+            * It 1: all cards from position displayed
+            * It 2: name the team and save in db
+            * It 3: prefilter by league, team, year, year range, card set
+            * It 4: search by player name
+        * Game play (loop through innings {loop through teams{loop through lineup{batter/pitcher matchup; check inning completion; check game completion}}}
+            * It 1: text description of what happens
+            * It 2: show player cards in proper locations on field
+            * It 3: batted and thrown ball animations
+            * It 4: substitutions
+            * It 5: choose ballpark and use an aerial photo of actual ballpark
+        * Scorecard when game is complete
+            * It 1: text description of box score
+            * It 2: actual scorecard
+            * It 3: write team stats to db
+            * It 4: write player stats to db
 * Test
 
 ## Micronaut
