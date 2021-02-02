@@ -1,4 +1,4 @@
-# MicroWhiz Hackathon Project
+# CardPlayHackathon Project
 
 ## Project Plan
 * Download The Mole and try to learn from it
