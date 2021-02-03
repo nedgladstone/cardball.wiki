@@ -1,4 +1,4 @@
-# CardPlayHackathon Project
+# CardBall Hackathon Project
 
 ## Project Plan
 * Download The Mole and try to learn from it
