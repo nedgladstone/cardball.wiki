@@ -43,6 +43,10 @@
         * Java objects?
     * One-time read of CSV file or web scrape to get a set of cards and populate a pg db
         * Copy from WhizKids Hack
+    * One-time web scrape to get player stats into db
+        * Find player by name: http://lookup-service-prod.mlb.com/json/named.search_player_all.bam?sport_code=%27mlb%27&name_part=%27hutton%25%27 
+        * Player season hitting stats: http://lookup-service-prod.mlb.com/json/named.sport_hitting_tm.bam?league_list_id=%27mlb%27&game_type=%27R%27&season=%272017%27&player_id=%27493316%27 
+        * Player season pitching stats: http://lookup-service-prod.mlb.com/json/named.sport_pitching_tm.bam?league_list_id='mlb'&game_type='R'&season='2017'&player_id='592789' 
     * One-time web scrape to get card images into db
         * Copy from WhizKids Hack
     * Micronaut server
